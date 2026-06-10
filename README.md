@@ -50,7 +50,7 @@
 - 🔍 [**Phishing Website Detector**](https://github.com/JiyaJibu/phishing-website-detector)  
   → ML-based phishing detection system using URL, domain, and JavaScript features.
 
--🔍 **Multimodal Spoofing Detection**
+-🔍 [**Multimodal Spoofing Detection**](https://github.com/JiyaJibu/Multimodal_Project)
 → Deep learning-based spoof detection system leveraging facial, audio, and behavioral cues to identify impersonation and presentation attacks.
 
 ---
